@@ -1,0 +1,19 @@
+.build/
+*.log
+.env*
+.DS_Store
+node_modules/
+dist/
+results/
+实验回放.html
+*.jsonl
+*.pem
+.credentials*
+# Local playback tool depends on personal session traces.
+report.mjs
+*.png
+*.pptx
+*.zip
+*.tgz
+*.app/
+*.local.*

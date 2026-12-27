@@ -1,0 +1,17 @@
+{
+  "name": "toy-skydive",
+  "version": "0.1.0-dev",
+  "description": "An experimental macOS desktop agent with bounded action programs",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test *.test.mjs",
+    "demo": "node demo.mjs",
+    "doctor": "node cli.mjs --doctor",
+    "desktop": "node mac.mjs",
+    "bench:web": "node browser-compare.mjs"
+  }
+}
